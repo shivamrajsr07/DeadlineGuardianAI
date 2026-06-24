@@ -13,7 +13,7 @@ import {
 } from 'firebase/firestore'
 import { db, firebaseReady } from '../lib/firebase'
 import { demoTasks } from '../data/demoData'
-import { useAuth } from '../context/AuthContext'
+import { useAuth } from './useAuth'
 
 export function useTasks() {
   const { user } = useAuth()

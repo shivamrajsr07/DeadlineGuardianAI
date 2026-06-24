@@ -1,6 +1,6 @@
 import { Mail, ShieldCheck, User } from 'lucide-react'
 import PageHeader from '../components/PageHeader.jsx'
-import { useAuth } from '../context/AuthContext.jsx'
+import { useAuth } from '../hooks/useAuth.js'
 import { firebaseReady } from '../lib/firebase.js'
 
 export default function Profile() {

@@ -1,4 +1,5 @@
 # Logs
+
 logs
 *.log
 npm-debug.log*
@@ -7,18 +8,64 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Dependencies
+
+node_modules/
+
+# Build outputs
+
+dist/
+dist-ssr/
+build/
+
+# Environment variables (IMPORTANT)
+
+.env
+.env.*
+frontend/.env
+backend/.env
+
+# Firebase
+
+firebase-debug.log
+.firebaserc.local
+
+# Vercel
+
+.vercel/
+
+# Local files
+
 *.local
 
 # Editor directories and files
+
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
+Thumbs.db
+
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+
+# Service Account Keys
+
+serviceAccountKey.json
+firebase-adminsdk.json
+google-credentials.json
+*.pem
+*.key
+
+# Coverage
+
+coverage/
+
+# Cache
+
+.cache/
+.temp/
+tmp/

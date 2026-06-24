@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Bot, Send, Sparkles } from 'lucide-react'
 import PageHeader from '../components/PageHeader.jsx'
-import { useAuth } from '../context/AuthContext.jsx'
+import { useAuth } from '../hooks/useAuth.js'
 import { useTasks } from '../hooks/useTasks.js'
 import { apiFetch } from '../lib/api.js'
 

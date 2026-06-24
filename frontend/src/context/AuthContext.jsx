@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import {
   createUserWithEmailAndPassword,
   onAuthStateChanged,
@@ -7,8 +7,7 @@ import {
   updateProfile,
 } from 'firebase/auth'
 import { auth, firebaseReady } from '../lib/firebase'
-
-const AuthContext = createContext(null)
+import { AuthContext } from './authContextValue'
 
 const demoUser = {
   uid: 'demo-user',
@@ -53,8 +52,4 @@ export function AuthProvider({ children }) {
   )
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>
-}
-
-export function useAuth() {
-  return useContext(AuthContext)
 }

@@ -4,7 +4,7 @@ import ChartPanel from '../components/ChartPanel.jsx'
 import PageHeader from '../components/PageHeader.jsx'
 import StatCard from '../components/StatCard.jsx'
 import TaskCard from '../components/TaskCard.jsx'
-import { useAuth } from '../context/AuthContext.jsx'
+import { useAuth } from '../hooks/useAuth.js'
 import { activity } from '../data/demoData'
 import { useTasks } from '../hooks/useTasks.js'
 

@@ -4,7 +4,7 @@ import EmptyState from '../components/EmptyState.jsx'
 import PageHeader from '../components/PageHeader.jsx'
 import TaskCard from '../components/TaskCard.jsx'
 import { apiFetch } from '../lib/api.js'
-import { useAuth } from '../context/AuthContext.jsx'
+import { useAuth } from '../hooks/useAuth.js'
 import { useTasks } from '../hooks/useTasks.js'
 
 const initialForm = {

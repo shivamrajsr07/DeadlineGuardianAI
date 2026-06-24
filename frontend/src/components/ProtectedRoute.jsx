@@ -1,6 +1,6 @@
 import { Navigate } from 'react-router-dom'
 import { Loader2 } from 'lucide-react'
-import { useAuth } from '../context/AuthContext.jsx'
+import { useAuth } from '../hooks/useAuth.js'
 
 export default function ProtectedRoute({ children }) {
   const { user, loading } = useAuth()

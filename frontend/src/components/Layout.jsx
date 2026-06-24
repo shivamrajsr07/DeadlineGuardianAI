@@ -13,7 +13,7 @@ import {
   User,
 } from 'lucide-react'
 import { useState } from 'react'
-import { useAuth } from '../context/AuthContext.jsx'
+import { useAuth } from '../hooks/useAuth.js'
 
 const navItems = [
   ['Dashboard', '/app', LayoutDashboard],
